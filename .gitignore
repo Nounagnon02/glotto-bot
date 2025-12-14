@@ -1,0 +1,65 @@
+# Environnement virtuel Python
+venv/
+env/
+.venv/
+ENV/
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Variables d'environnement (NE JAMAIS COMMIT)
+.env
+.env.local
+.env.production
+
+# Base de données SQLite
+*.db
+*.sqlite
+*.sqlite3
+glotto_bot.db
+
+# Fichiers audio générés
+audios/
+*.mp3
+
+# IDE et éditeurs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Tests
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ngrok
+ngrok.exe
+ngrok
+
+# Fichiers temporaires
+tmp/
+temp/
+*.tmp

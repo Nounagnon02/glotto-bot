@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLOTTO-BOT - Dashboard Admin</title>
+    <style>
+        :root {
+            --primary: #2E7D32;
+            --primary-light: #4CAF50;
+            --secondary: #FFC107;
+            --dark: #1B5E20;
+            --light: #E8F5E9;
+            --text: #212121;
+            --text-light: #757575;
+            --white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--light) 0%, #C8E6C9 100%);
+            min-height: 100vh;
+            color: var(--text);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
+            color: var(--white);
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        header p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .stat-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-card h3 {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card .value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .stat-card .trend {
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        .trend.positive {
+            color: #4CAF50;
+        }
+
+        .trend.negative {
+            color: #F44336;
+        }
+
+        .section {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #E0E0E0;
+        }
+
+        th {
+            background: var(--light);
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        tr:hover {
+            background: #FAFAFA;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .badge.success {
+            background: #E8F5E9;
+            color: #2E7D32;
+        }
+
+        .badge.warning {
+            background: #FFF3E0;
+            color: #E65100;
+        }
+
+        .badge.info {
+            background: #E3F2FD;
+            color: #1565C0;
+        }
+
+        .progress-bar {
+            background: #E0E0E0;
+            border-radius: 10px;
+            height: 10px;
+            overflow: hidden;
+        }
+
+        .progress-bar .fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        .refresh-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background 0.3s ease;
+        }
+
+        .refresh-btn:hover {
+            background: var(--dark);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-light);
+        }
+
+        .empty-state .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .loading {
+            animation: pulse 1.5s infinite;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🇧🇯 GLOTTO-BOT Admin</h1>
+        <p>Dashboard de suivi et statistiques</p>
+    </header>
+
+    <div class="container">
+        <!-- Statistiques générales -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="icon">📚</div>
+                <h3>Termes dans le lexique</h3>
+                <div class="value" id="total-terms">49</div>
+                <div class="trend positive">✓ Lexique complet</div>
+            </div>
+            <div class="stat-card">
+                <div class="icon">🔍</div>
+                <h3>Recherches totales</h3>
+                <div class="value" id="total-searches">-</div>
+                <div class="trend" id="searches-trend"></div>
+            </div>
+            <div class="stat-card">
+                <div class="icon">🎯</div>
+                <h3>Quiz joués</h3>
+                <div class="value" id="total-quizzes">-</div>
+                <div class="trend" id="quizzes-trend"></div>
+            </div>
+            <div class="stat-card">
+                <div class="icon">😊</div>
+                <h3>Satisfaction</h3>
+                <div class="value" id="satisfaction">-</div>
+                <div class="trend" id="satisfaction-trend"></div>
+            </div>
+        </div>
+
+        <!-- Mots populaires -->
+        <div class="section">
+            <h2>🔥 Mots les plus recherchés</h2>
+            <table id="popular-words">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Mot</th>
+                        <th>Matière</th>
+                        <th>Recherches</th>
+                        <th>Satisfaction</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Mots manquants -->
+        <div class="section">
+            <h2>❓ Mots demandés (non trouvés)</h2>
+            <table id="missing-words">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Mot recherché</th>
+                        <th>Demandes</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Suggestions en attente -->
+        <div class="section">
+            <h2>📝 Suggestions en attente</h2>
+            <table id="suggestions">
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>Mot</th>
+                        <th>Suggestion</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Feedbacks récents -->
+        <div class="section">
+            <h2>💬 Feedbacks par mot</h2>
+            <table id="feedbacks">
+                <thead>
+                    <tr>
+                        <th>Mot</th>
+                        <th>👍 Utile</th>
+                        <th>👎 Pas utile</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <button class="refresh-btn" onclick="loadData()">
+        🔄 Actualiser
+    </button>
+
+    <footer>
+        <p>GLOTTO-BOT © 2025 - Hackathon SDSN Bénin</p>
+    </footer>
+
+    <script>
+        // Configuration API
+        const API_BASE = '/api';
+
+        // Charger les données
+        async function loadData() {
+            try {
+                // Ici, vous pouvez ajouter des appels API pour charger les données
+                // Pour l'instant, affichons des données de démonstration
+                
+                document.getElementById('total-searches').textContent = '127';
+                document.getElementById('searches-trend').textContent = '↑ +23 aujourd\'hui';
+                document.getElementById('searches-trend').classList.add('positive');
+                
+                document.getElementById('total-quizzes').textContent = '45';
+                document.getElementById('quizzes-trend').textContent = '↑ +8 aujourd\'hui';
+                document.getElementById('quizzes-trend').classList.add('positive');
+                
+                document.getElementById('satisfaction').textContent = '87%';
+                document.getElementById('satisfaction-trend').textContent = '👍 Très bon';
+                document.getElementById('satisfaction-trend').classList.add('positive');
+                
+                // Données de démonstration pour les tableaux
+                loadPopularWords();
+                loadMissingWords();
+                loadSuggestions();
+                loadFeedbacks();
+                
+            } catch (error) {
+                console.error('Erreur lors du chargement:', error);
+            }
+        }
+
+        function loadPopularWords() {
+            const tbody = document.querySelector('#popular-words tbody');
+            const data = [
+                { rank: 1, word: 'atome', matiere: 'Chimie', searches: 45, satisfaction: 92 },
+                { rank: 2, word: 'cellule', matiere: 'SVT', searches: 38, satisfaction: 88 },
+                { rank: 3, word: 'vitesse', matiere: 'Physique', searches: 32, satisfaction: 95 },
+                { rank: 4, word: 'équation', matiere: 'Mathématiques', searches: 28, satisfaction: 78 },
+                { rank: 5, word: 'photosynthèse', matiere: 'SVT', searches: 24, satisfaction: 90 },
+            ];
+            
+            tbody.innerHTML = data.map(item => `
+                <tr>
+                    <td><strong>#${item.rank}</strong></td>
+                    <td>${item.word}</td>
+                    <td><span class="badge info">${item.matiere}</span></td>
+                    <td>${item.searches}</td>
+                    <td>
+                        <div class="progress-bar">
+                            <div class="fill" style="width: ${item.satisfaction}%"></div>
+                        </div>
+                        <small>${item.satisfaction}%</small>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function loadMissingWords() {
+            const tbody = document.querySelector('#missing-words tbody');
+            const data = [
+                { word: 'photon', count: 12 },
+                { word: 'enzyme', count: 8 },
+                { word: 'mitochondrie', count: 6 },
+            ];
+            
+            tbody.innerHTML = data.map((item, i) => `
+                <tr>
+                    <td>${i + 1}</td>
+                    <td><strong>${item.word}</strong></td>
+                    <td>${item.count}x</td>
+                    <td><button class="badge success" onclick="addWord('${item.word}')">+ Ajouter</button></td>
+                </tr>
+            `).join('');
+        }
+
+        function loadSuggestions() {
+            const tbody = document.querySelector('#suggestions tbody');
+            const data = [
+                { type: 'new_word', word: 'ion', suggestion: 'Particule chargée électriquement', date: '12/12/2025' },
+                { type: 'better_translation', word: 'atome', suggestion: 'Nu kpɛvi tɔn', date: '11/12/2025' },
+            ];
+            
+            tbody.innerHTML = data.map(item => `
+                <tr>
+                    <td><span class="badge ${item.type === 'new_word' ? 'success' : 'warning'}">${item.type === 'new_word' ? 'Nouveau mot' : 'Traduction'}</span></td>
+                    <td>${item.word}</td>
+                    <td>${item.suggestion}</td>
+                    <td>${item.date}</td>
+                    <td>
+                        <button class="badge success">✓</button>
+                        <button class="badge warning">✗</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function loadFeedbacks() {
+            const tbody = document.querySelector('#feedbacks tbody');
+            const data = [
+                { word: 'atome', helpful: 42, notHelpful: 3 },
+                { word: 'cellule', helpful: 35, notHelpful: 4 },
+                { word: 'vitesse', helpful: 30, notHelpful: 2 },
+            ];
+            
+            tbody.innerHTML = data.map(item => {
+                const score = Math.round((item.helpful / (item.helpful + item.notHelpful)) * 100);
+                return `
+                    <tr>
+                        <td><strong>${item.word}</strong></td>
+                        <td>${item.helpful}</td>
+                        <td>${item.notHelpful}</td>
+                        <td>
+                            <div class="progress-bar">
+                                <div class="fill" style="width: ${score}%"></div>
+                            </div>
+                            <small>${score}%</small>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function addWord(word) {
+            alert(`Fonctionnalité à venir: Ajouter "${word}" au lexique`);
+        }
+
+        // Charger les données au démarrage
+        document.addEventListener('DOMContentLoaded', loadData);
+    </script>
+</body>
+</html>

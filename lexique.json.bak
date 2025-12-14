@@ -1,0 +1,394 @@
+[
+    {
+        "mot": "atome",
+        "matiere": "Chimie",
+        "definition_fr": "La plus petite partie d'un corps simple pouvant se combiner chimiquement.",
+        "traduction_fon": "Nu kpɛvi kpɛvi",
+        "explication_locale": "C'est comme le plus petit grain de sable qu'on ne peut pas diviser.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "molécule",
+        "matiere": "Chimie",
+        "definition_fr": "Ensemble d'atomes liés entre eux formant la plus petite partie d'un corps composé.",
+        "traduction_fon": "Atɔmu lɛ ɖò kplé",
+        "explication_locale": "C'est quand plusieurs grains (atomes) se tiennent ensemble.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "électron",
+        "matiere": "Chimie",
+        "definition_fr": "Particule négative qui tourne autour du noyau de l'atome.",
+        "traduction_fon": "Mi kpɛvi e nɔ lɛlɛ dó atɔmu wu",
+        "explication_locale": "C'est comme une petite mouche qui tourne autour d'un fruit.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "proton",
+        "matiere": "Chimie",
+        "definition_fr": "Particule positive située dans le noyau de l'atome.",
+        "traduction_fon": "Mi ɖagbe e ɖo atɔmu tɛntin",
+        "explication_locale": "C'est une graine positive au centre du fruit (atome).",
+        "confiance": "validé"
+    },
+    {
+        "mot": "neutron",
+        "matiere": "Chimie",
+        "definition_fr": "Particule sans charge électrique située dans le noyau de l'atome.",
+        "traduction_fon": "Mi e ma ɖó hlɔnhlɔn ǎ",
+        "explication_locale": "C'est une graine neutre, ni positive ni négative.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "réaction chimique",
+        "matiere": "Chimie",
+        "definition_fr": "Transformation d'une ou plusieurs substances en d'autres substances nouvelles.",
+        "traduction_fon": "Nǔ huzu nǔ ɖevo",
+        "explication_locale": "Quand tu mélanges du citron et du bicarbonate, ça mousse : c'est une réaction.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "acide",
+        "matiere": "Chimie",
+        "definition_fr": "Substance qui a un pH inférieur à 7 et peut attaquer les métaux.",
+        "traduction_fon": "Nǔ wɛwɛ e nɔ ɖu ganxu",
+        "explication_locale": "Le jus de citron est acide, il pique sur la langue.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "base",
+        "matiere": "Chimie",
+        "definition_fr": "Substance qui a un pH supérieur à 7, souvent savonneuse au toucher.",
+        "traduction_fon": "Nǔ e nɔ ɖó sabɔ sín xlɛ́",
+        "explication_locale": "Le savon est une base, il glisse entre les doigts.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "solution",
+        "matiere": "Chimie",
+        "definition_fr": "Mélange homogène d'un soluté dissous dans un solvant.",
+        "traduction_fon": "Nǔ e zɛ́n ɖó kpɔ́",
+        "explication_locale": "Quand tu mets du sucre dans l'eau et qu'il disparaît.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "oxygène",
+        "matiere": "Chimie",
+        "definition_fr": "Gaz indispensable à la respiration, représente 21% de l'air.",
+        "traduction_fon": "Jǐ e mǐ nɔ gbà",
+        "explication_locale": "C'est l'air pur qu'on respire pour vivre.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "vitesse",
+        "matiere": "Physique",
+        "definition_fr": "Rapport entre la distance parcourue et le temps mis pour la parcourir.",
+        "traduction_fon": "Wě yiyi",
+        "explication_locale": "C'est à quelle rapidité quelque chose bouge. Une moto va plus vite qu'un vélo.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "accélération",
+        "matiere": "Physique",
+        "definition_fr": "Variation de la vitesse par unité de temps.",
+        "traduction_fon": "Wě yiyi huhuzu",
+        "explication_locale": "Quand une voiture démarre et va de plus en plus vite.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "force",
+        "matiere": "Physique",
+        "definition_fr": "Action capable de modifier le mouvement ou la forme d'un objet.",
+        "traduction_fon": "Hlɔnhlɔn",
+        "explication_locale": "C'est ce que tu utilises pour pousser une table ou tirer une corde.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "masse",
+        "matiere": "Physique",
+        "definition_fr": "Quantité de matière contenue dans un corps, mesurée en kilogrammes.",
+        "traduction_fon": "Kló",
+        "explication_locale": "C'est combien de matière il y a dans quelque chose. Un sac de riz a plus de masse qu'une plume.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "poids",
+        "matiere": "Physique",
+        "definition_fr": "Force avec laquelle la Terre attire un objet, mesurée en newtons.",
+        "traduction_fon": "Kló nǔ e ayikúngban nɔ dɔn",
+        "explication_locale": "C'est pourquoi quand tu lâches une mangue, elle tombe par terre.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "pesanteur",
+        "matiere": "Physique",
+        "definition_fr": "Force d'attraction que la Terre exerce sur tous les corps.",
+        "traduction_fon": "Ayikúngban dɔndɔn",
+        "explication_locale": "C'est la force invisible qui fait tomber les choses vers le sol.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "gravité",
+        "matiere": "Physique",
+        "definition_fr": "Phénomène d'attraction universelle entre les corps possédant une masse.",
+        "traduction_fon": "Nǔ dɔndɔn dó yeɖée",
+        "explication_locale": "Les grosses choses attirent les petites, comme la Terre attire la Lune.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "énergie",
+        "matiere": "Physique",
+        "definition_fr": "Capacité d'un système à produire un travail, un mouvement ou de la chaleur.",
+        "traduction_fon": "Hlɔnhlɔn azɔ̌ tɔn",
+        "explication_locale": "C'est ce qui permet de bouger, chauffer, éclairer. L'essence donne de l'énergie à la moto.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "électricité",
+        "matiere": "Physique",
+        "definition_fr": "Forme d'énergie due au déplacement de particules chargées (électrons).",
+        "traduction_fon": "Myɔ́",
+        "explication_locale": "C'est ce qui allume les ampoules et fait marcher la télé.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "courant électrique",
+        "matiere": "Physique",
+        "definition_fr": "Déplacement ordonné de charges électriques dans un conducteur.",
+        "traduction_fon": "Myɔ́ yiyi",
+        "explication_locale": "C'est comme l'eau qui coule dans un tuyau, mais avec de l'électricité dans un fil.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "tension électrique",
+        "matiere": "Physique",
+        "definition_fr": "Différence de potentiel entre deux points, mesurée en volts.",
+        "traduction_fon": "Myɔ́ hlɔnhlɔn",
+        "explication_locale": "C'est la force qui pousse l'électricité à circuler. Plus c'est fort, plus c'est dangereux.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "résistance",
+        "matiere": "Physique",
+        "definition_fr": "Opposition d'un matériau au passage du courant électrique.",
+        "traduction_fon": "Myɔ́ xixo",
+        "explication_locale": "Certains fils laissent passer le courant facilement, d'autres résistent.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "onde",
+        "matiere": "Physique",
+        "definition_fr": "Propagation d'une perturbation qui transporte de l'énergie sans transporter de matière.",
+        "traduction_fon": "Nǔ e nɔ yì wá",
+        "explication_locale": "Quand tu jettes une pierre dans l'eau, les cercles qui se forment sont des ondes.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "fréquence",
+        "matiere": "Physique",
+        "definition_fr": "Nombre de fois qu'un phénomène se répète par seconde, mesuré en hertz.",
+        "traduction_fon": "Azɔn nabi e nǔ ɖé nɔ wá é",
+        "explication_locale": "C'est combien de fois quelque chose vibre en une seconde.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "chaleur",
+        "matiere": "Physique",
+        "definition_fr": "Transfert d'énergie thermique d'un corps chaud vers un corps froid.",
+        "traduction_fon": "Zogbɛ́",
+        "explication_locale": "C'est ce que tu ressens quand tu t'approches du feu.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "température",
+        "matiere": "Physique",
+        "definition_fr": "Grandeur physique qui mesure le degré de chaleur d'un corps.",
+        "traduction_fon": "Zogbɛ́ jlɛ́",
+        "explication_locale": "C'est savoir si quelque chose est chaud ou froid. On la mesure avec un thermomètre.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "pression",
+        "matiere": "Physique",
+        "definition_fr": "Force exercée par unité de surface.",
+        "traduction_fon": "Nǔ dindɔn",
+        "explication_locale": "Quand tu appuies fort sur quelque chose avec ton doigt.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "cellule",
+        "matiere": "SVT",
+        "definition_fr": "Unité de base du vivant, la plus petite structure capable de vie autonome.",
+        "traduction_fon": "Gbɛ̀ xwé kpɛví",
+        "explication_locale": "C'est comme une petite maison vivante. Notre corps en a des milliards.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "noyau cellulaire",
+        "matiere": "SVT",
+        "definition_fr": "Partie centrale de la cellule qui contient l'ADN.",
+        "traduction_fon": "Gbɛ̀ xwé nukún",
+        "explication_locale": "C'est le chef de la cellule, il contient toutes les informations.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "ADN",
+        "matiere": "SVT",
+        "definition_fr": "Molécule qui contient les instructions génétiques de tous les êtres vivants.",
+        "traduction_fon": "Wěma gbɛ̀ tɔn",
+        "explication_locale": "C'est le livre de recettes qui dit comment fabriquer ton corps.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "gène",
+        "matiere": "SVT",
+        "definition_fr": "Portion d'ADN qui code pour un caractère héréditaire.",
+        "traduction_fon": "Wema gbɛ̀ akpáxwé",
+        "explication_locale": "C'est une instruction précise, comme 'yeux noirs' ou 'cheveux frisés'.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "chromosome",
+        "matiere": "SVT",
+        "definition_fr": "Structure qui porte les gènes, visible lors de la division cellulaire.",
+        "traduction_fon": "Wěma kán e ɖó gène lɛ",
+        "explication_locale": "C'est comme un collier qui porte plusieurs perles (gènes).",
+        "confiance": "validé"
+    },
+    {
+        "mot": "photosynthèse",
+        "matiere": "SVT",
+        "definition_fr": "Processus par lequel les plantes fabriquent leur nourriture grâce à la lumière.",
+        "traduction_fon": "Atín nɔ ɖa nǔɖuɖu ɖò weziza mɛ",
+        "explication_locale": "Les plantes mangent la lumière du soleil pour grandir.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "respiration",
+        "matiere": "SVT",
+        "definition_fr": "Échange gazeux permettant aux cellules de produire de l'énergie.",
+        "traduction_fon": "Jǐgbigbá",
+        "explication_locale": "C'est quand on inspire de l'air pur et on rejette de l'air usé.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "digestion",
+        "matiere": "SVT",
+        "definition_fr": "Transformation des aliments en nutriments absorbables par le corps.",
+        "traduction_fon": "Nǔɖuɖu gbigbá",
+        "explication_locale": "C'est quand ton ventre transforme la nourriture en énergie.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "circulation sanguine",
+        "matiere": "SVT",
+        "definition_fr": "Mouvement continu du sang dans le corps pompé par le cœur.",
+        "traduction_fon": "Hun yiyi ɖò wǔ mɛ",
+        "explication_locale": "Le sang voyage partout dans ton corps grâce au cœur.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "système nerveux",
+        "matiere": "SVT",
+        "definition_fr": "Ensemble des organes qui contrôlent les actions du corps (cerveau, nerfs).",
+        "traduction_fon": "Wǔ sín akpáxwé e nɔ ɖè wě",
+        "explication_locale": "C'est le système de commande de ton corps, avec le cerveau comme chef.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "écosystème",
+        "matiere": "SVT",
+        "definition_fr": "Ensemble formé par un milieu naturel et les êtres vivants qui l'habitent.",
+        "traduction_fon": "Fí e nǔ gbɛví lɛ nɔ nɔ",
+        "explication_locale": "La forêt avec ses arbres, animaux et insectes forme un écosystème.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "espèce",
+        "matiere": "SVT",
+        "definition_fr": "Groupe d'êtres vivants qui peuvent se reproduire entre eux.",
+        "traduction_fon": "Alɔkpa",
+        "explication_locale": "Les chats sont une espèce, les chiens une autre. Ils ne peuvent pas avoir de bébés ensemble.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "biodiversité",
+        "matiere": "SVT",
+        "definition_fr": "Variété de toutes les formes de vie sur Terre.",
+        "traduction_fon": "Nǔ gbɛví lɛ bǐ vovo",
+        "explication_locale": "C'est la richesse de tous les animaux, plantes et insectes différents.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "équation",
+        "matiere": "Mathématiques",
+        "definition_fr": "Égalité mathématique contenant une ou plusieurs inconnues à trouver.",
+        "traduction_fon": "Nǔ e è ɖó na ba",
+        "explication_locale": "C'est une question de maths où il faut trouver le nombre caché.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "inconnue",
+        "matiere": "Mathématiques",
+        "definition_fr": "Valeur à déterminer dans une équation, souvent notée x.",
+        "traduction_fon": "Nǔ e è ma tuùn ǎ",
+        "explication_locale": "C'est le nombre mystère qu'on cherche dans une équation.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "fonction",
+        "matiere": "Mathématiques",
+        "definition_fr": "Relation qui associe à chaque valeur d'entrée une unique valeur de sortie.",
+        "traduction_fon": "Nǔ e nɔ sɔ́ ɖokpo huzu ɖevo",
+        "explication_locale": "C'est comme une machine : tu mets un nombre, elle te donne un autre.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "vecteur",
+        "matiere": "Mathématiques",
+        "definition_fr": "Grandeur caractérisée par une direction, un sens et une norme.",
+        "traduction_fon": "Nǔ e ɖó ali kpo hlɔnhlɔn kpo",
+        "explication_locale": "C'est une flèche qui montre où aller et avec quelle force.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "dérivée",
+        "matiere": "Mathématiques",
+        "definition_fr": "Mesure de la variation instantanée d'une fonction.",
+        "traduction_fon": "Nǔ huhuzu wěwě",
+        "explication_locale": "C'est à quelle vitesse une courbe monte ou descend à un point précis.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "intégrale",
+        "matiere": "Mathématiques",
+        "definition_fr": "Opération qui calcule l'aire sous une courbe.",
+        "traduction_fon": "Lɛngbɔ e ɖò akpɔ́ glɔ́",
+        "explication_locale": "C'est calculer toute la surface cachée sous une ligne courbe.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "probabilité",
+        "matiere": "Mathématiques",
+        "definition_fr": "Mesure de la chance qu'un événement se produise.",
+        "traduction_fon": "Ali nabi e nǔ ɖé sixu jɛ",
+        "explication_locale": "C'est les chances que quelque chose arrive. Pile ou face, c'est 50%.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "pourcentage",
+        "matiere": "Mathématiques",
+        "definition_fr": "Proportion exprimée sur une base de 100.",
+        "traduction_fon": "Nǔ ɖó kanweko jí",
+        "explication_locale": "50% veut dire la moitié. 100% veut dire tout.",
+        "confiance": "validé"
+    },
+    {
+        "mot": "fraction",
+        "matiere": "Mathématiques",
+        "definition_fr": "Nombre représentant une partie d'un tout, écrit sous forme a/b.",
+        "traduction_fon": "Akpáxwé",
+        "explication_locale": "1/2 c'est la moitié, 1/4 c'est un quart. Comme couper un gâteau.",
+        "confiance": "validé"
+    }
+]

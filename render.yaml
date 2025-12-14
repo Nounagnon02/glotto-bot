@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: glotto-bot
+    env: python
+    region: frankfurt
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: SERVER_URL
+        sync: false
+      - key: FLASK_DEBUG
+        value: "false"
+    healthCheckPath: /

@@ -1,0 +1,142 @@
+{
+  "atome": [
+    {
+      "question": "L'atome est : a) une petite pomme b) la plus petite partie d'un corps c) une cellule",
+      "reponse": "b"
+    },
+    {
+      "question": "Quelle est la traduction Fon de 'atome' ? a) Nu kpɛvi kpɛvi b) Wê c) Ayi dɔn mɛ",
+      "reponse": "a"
+    },
+    {
+      "question": "Les atomes peuvent-ils se diviser facilement ? a) Oui b) Non c) Parfois",
+      "reponse": "b"
+    }
+  ],
+  "vitesse": [
+    {
+      "question": "La vitesse est : a) une force b) un rapport distance/temps c) une couleur",
+      "reponse": "b"
+    },
+    {
+      "question": "Si tu parcours 10 km en 2 heures, ta vitesse est : a) 20 km/h b) 5 km/h c) 12 km/h",
+      "reponse": "b"
+    },
+    {
+      "question": "La vitesse se mesure en : a) kilogrammes b) mètres par seconde c) degrés",
+      "reponse": "b"
+    }
+  ],
+  "cellule": [
+    {
+      "question": "La cellule est : a) un téléphone b) l'unité de base du vivant c) un type de prison",
+      "reponse": "b"
+    },
+    {
+      "question": "Où trouve-t-on des cellules ? a) Seulement dans les animaux b) Dans tous les êtres vivants c) Uniquement dans les plantes",
+      "reponse": "b"
+    },
+    {
+      "question": "Le noyau de la cellule contient : a) de l'eau b) de l'ADN c) du sucre",
+      "reponse": "b"
+    }
+  ],
+  "force": [
+    {
+      "question": "La force permet de : a) dormir b) modifier le mouvement d'un objet c) voir dans le noir",
+      "reponse": "b"
+    },
+    {
+      "question": "L'unité de la force est : a) le mètre b) le Newton c) le kilogramme",
+      "reponse": "b"
+    },
+    {
+      "question": "Pousser une table est un exemple de : a) masse b) force c) vitesse",
+      "reponse": "b"
+    }
+  ],
+  "photosynthèse": [
+    {
+      "question": "La photosynthèse concerne : a) les animaux b) les plantes c) les roches",
+      "reponse": "b"
+    },
+    {
+      "question": "Pour faire la photosynthèse, les plantes ont besoin de : a) obscurité b) lumière c) bruit",
+      "reponse": "b"
+    },
+    {
+      "question": "La photosynthèse produit : a) du CO2 b) de l'oxygène c) du méthane",
+      "reponse": "b"
+    }
+  ],
+  "équation": [
+    {
+      "question": "Une équation contient : a) seulement des chiffres b) une inconnue à trouver c) des dessins",
+      "reponse": "b"
+    },
+    {
+      "question": "Dans 2x + 3 = 7, que vaut x ? a) 2 b) 4 c) 7",
+      "reponse": "a"
+    },
+    {
+      "question": "L'inconnue est souvent notée : a) π b) x c) %",
+      "reponse": "b"
+    }
+  ],
+  "molécule": [
+    {
+      "question": "Une molécule est formée de : a) cellules b) atomes liés c) planètes",
+      "reponse": "b"
+    },
+    {
+      "question": "L'eau (H2O) est : a) un atome b) une molécule c) un électron",
+      "reponse": "b"
+    },
+    {
+      "question": "Les atomes dans une molécule sont : a) séparés b) liés ensemble c) identiques",
+      "reponse": "b"
+    }
+  ],
+  "énergie": [
+    {
+      "question": "L'énergie permet de : a) produire du travail b) créer de la matière c) voyager dans le temps",
+      "reponse": "a"
+    },
+    {
+      "question": "L'essence donne de l'énergie : a) chimique b) nucléaire c) magnétique",
+      "reponse": "a"
+    },
+    {
+      "question": "L'énergie peut se transformer mais : a) disparaît b) ne se crée pas c) double",
+      "reponse": "b"
+    }
+  ],
+  "ADN": [
+    {
+      "question": "L'ADN contient : a) des vitamines b) des instructions génétiques c) de l'eau",
+      "reponse": "b"
+    },
+    {
+      "question": "L'ADN se trouve dans : a) le noyau cellulaire b) l'estomac c) l'air",
+      "reponse": "a"
+    },
+    {
+      "question": "L'ADN détermine : a) ton âge b) tes caractères héréditaires c) ton adresse",
+      "reponse": "b"
+    }
+  ],
+  "pesanteur": [
+    {
+      "question": "La pesanteur fait : a) voler les objets b) tomber les objets c) flotter les objets",
+      "reponse": "b"
+    },
+    {
+      "question": "La pesanteur est due à : a) l'air b) la Terre c) le Soleil",
+      "reponse": "b"
+    },
+    {
+      "question": "Sur la Lune, la pesanteur est : a) plus forte b) plus faible c) identique",
+      "reponse": "b"
+    }
+  ]
+}
